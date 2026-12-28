@@ -1,17 +1,17 @@
-const CACHE_NAME = "hallo-4e-v2.2.3";
+const CACHE_NAME = "hallo-4e-v2.2.2";
 const APP_SHELL = [
   "/",
   "/index.html",
-  "/styles.css?v=2.2.3",
-  "/app.js?v=2.2.3",
-  "/course4e.js?v=2.2.3",
-  "/grammar-plus.js?v=2.2.3",
-  "/grammar-extra.js?v=2.2.3",
-  "/course-chapters.js?v=2.2.3",
+  "/styles.css?v=2.2.2",
+  "/app.js?v=2.2.2",
+  "/course4e.js?v=2.2.2",
+  "/grammar-plus.js?v=2.2.2",
+  "/grammar-extra.js?v=2.2.2",
+  "/course-chapters.js?v=2.2.2",
   "/favicon.svg",
   "/manifest.webmanifest",
-  "/icons/icon-192.png?v=2.2.3",
-  "/icons/icon-512.png?v=2.2.3"
+  "/icons/icon-192.png?v=2.2.2",
+  "/icons/icon-512.png?v=2.2.2"
 ];
 
 self.addEventListener("install", (event) => {
