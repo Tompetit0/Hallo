@@ -1274,7 +1274,7 @@ window.addEventListener("appinstalled", () => {
   showToast("Hallo. est installée. Bonne révision !");
 });
 if ("serviceWorker" in navigator) {
-  const registerServiceWorker = () => navigator.serviceWorker.register("/sw.js").catch(() => {});
+  const registerServiceWorker = () => navigator.serviceWorker.register("/sw.js?v=2.2.3").catch(() => {});
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", registerServiceWorker, { once: true });
   } else {
