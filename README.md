@@ -48,3 +48,7 @@ php -S 127.0.0.1:8000
 - Servir le site en **HTTPS** pour les cookies de session sécurisés et le service worker.
 - Aucune base de données externe n'est nécessaire ; les données sont stockées dans des fichiers JSON verrouillés.
 - Le README et l'historique Git ne sont pas nécessaires en production.
+
+---
+
+*Ce projet a été réalisé avec l'aide de l'intelligence artificielle (IA).*
